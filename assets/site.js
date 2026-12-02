@@ -1,7 +1,7 @@
 /* Puente Legal — interacciones del prototipo (v6). Sin dependencias. */
 (function () {
   "use strict";
-  var WA = "573223685085";
+  var WA = "573013371179";
   var doc = document.documentElement;
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var desk = window.matchMedia("(min-width: 960px)");
